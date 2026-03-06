@@ -3,6 +3,8 @@
 
 **MediMine** is a data-driven Streamlit application designed for heart disease risk analysis and prediction. Built as a data mining student project, it provides an interactive dashboard to explore patient demographics, visualize complex data relationships, and utilize a machine learning model for risk assessment.
 
+Try here: https://medimineapp-metzg9ygmuabhzuoe5uslp.streamlit.app/
+
 ## 🚀 Features
 
 -   **Interactive Dashboard**: Real-time metrics on patient totals, high-risk case prevalence, and average health indicators (Cholesterol, Blood Pressure).
